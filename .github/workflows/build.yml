@@ -23,7 +23,7 @@ jobs:
           cache: maven
 
       - name: Build shaded plugin JAR
-        mvn -B package --no-transfer-progress
+        run: mvn -B package --no-transfer-progress
 
       - name: Upload RainyVerify.jar
         uses: actions/upload-artifact@v4
