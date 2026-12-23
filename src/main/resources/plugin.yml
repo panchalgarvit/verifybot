@@ -1,0 +1,32 @@
+name: RainyVerify
+version: '${project.version}'
+main: com.rainy.verify.RainyVerifyPlugin
+api-version: '26.3'
+description: Minecraft to Discord verification with embedded bot (BY RAINY)
+author: RAINY
+
+commands:
+  verify:
+    description: Generate a unique 4-digit code to link your Discord account
+    usage: /verify
+    permission: rainyverify.verify
+  unlink:
+    description: Unlink your Minecraft account from Discord
+    usage: /unlink
+    permission: rainyverify.unlink
+  rainyverify:
+    description: RainyVerify staff/admin commands
+    usage: /rv <unlink|info|panel|status|reload>
+    aliases: [rv, rverify]
+    permission: rainyverify.admin
+
+permissions:
+  rainyverify.verify:
+    description: Allows players to use /verify
+    default: true
+  rainyverify.unlink:
+    description: Allows players to use /unlink
+    default: true
+  rainyverify.admin:
+    description: Allows staff to force-unlink, view info, repost panel, and reload
+    default: op

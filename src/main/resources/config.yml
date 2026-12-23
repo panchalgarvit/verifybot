@@ -1,0 +1,50 @@
+# ============================================================
+#  RainyVerify Configuration (Paper 26.3 | Offline/Cracked OK)
+# ============================================================
+
+discord:
+  # Your Discord bot token from https://discord.com/developers/applications
+  token: "PUT_YOUR_BOT_TOKEN_HERE"
+
+  # Bot status text -> displays as "Watching <status>"
+  status: "BY RAINY"
+
+  # Your Discord Server (Guild) ID
+  guild-id: "PUT_YOUR_GUILD_ID_HERE"
+
+  # Channel ID where the bot posts the verification panel + Verify button
+  verify-channel-id: "PUT_YOUR_VERIFY_CHANNEL_ID_HERE"
+
+  # Role ID given to players after they successfully verify
+  # Make sure the bot's own role is ABOVE this role in Discord Server Settings -> Roles!
+  verified-role-id: "PUT_YOUR_VERIFIED_ROLE_ID_HERE"
+
+  # Optional: Staff Role ID allowed to run /forceunlink in Discord
+  # (Members with Manage Server or Administrator permission can always use it)
+  staff-role-id: "PUT_YOUR_STAFF_ROLE_ID_HERE"
+
+verification:
+  # How long a 4-digit code remains valid (300 seconds = 5 minutes)
+  code-expiry-seconds: 300
+
+  # Short cooldown between /verify uses to prevent spam
+  command-cooldown-seconds: 2
+
+  # Brute-force protection for 4-digit codes (per Discord user)
+  max-failed-attempts: 5
+  attempt-window-seconds: 300
+
+panel:
+  title: "Minecraft Verification"
+  description: |-
+    Link your Minecraft account with Discord!
+
+    1. Join the Minecraft server and run **`/verify`**
+    2. Click the **Verify** button below
+    3. Enter your **4-digit code** (valid for 5 minutes)
+  button-label: "Verify"
+  footer: "RainyVerify • BY RAINY"
+  color: "#38BDF8"
+
+messages:
+  prefix: "<gradient:#00F5FF:#A855F7><bold>RAINY</bold></gradient> <dark_gray>»</dark_gray> "
